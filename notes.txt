@@ -1,0 +1,11 @@
+npm init -y
+
+instale o node
+
+npm install express
+
+server node
+
+node server.js
+
+inicaia server
